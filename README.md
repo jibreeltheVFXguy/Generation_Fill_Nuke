@@ -10,7 +10,6 @@ Works on stills, EXR sequences and MOV clips: the node freezes the timeline play
 
 - A Nuke node (`GenerationFill`) with real per-step progress, tile-colour status indicators, and automatic result loading via an internal Switch.
 - Two colour pipelines: **ACES** (result written as true ACES2065-1) and **scene-linear** — both pixel-verified.
-- The same engine as a standalone desktop app (`engine/genfill_ui.py`) for use without Nuke.
 - One-command setup that installs the engine and downloads the model automatically.
 
 ## Requirements
@@ -48,7 +47,7 @@ Then see [docs/USAGE.md](docs/USAGE.md).
 
 ```
 nuke/          Nuke node + subprocess bridge + installer template
-engine/        FLUX.2 engine workers + standalone GUI + requirements.txt
+engine/        FLUX.2 engine workers + requirements.txt
 configs/       ACES Studio Config (OCIO) used by the ACES pipeline
 docs/          INSTALL / USAGE / ARCHITECTURE
 setup.sh       One-shot installer (venv, deps, model, plugin)
