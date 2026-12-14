@@ -26,8 +26,10 @@ Works on stills, EXR sequences and MOV clips: the node freezes the timeline play
 
 ## Quickstart
 
+Download `Generation_Fill_Nuke.zip` from the [Releases page](https://github.com/jibreeltheVFXguy/Generation_Fill_Nuke/releases/latest), then run:
+
 ```bash
-# 1. Get the repo: download the ZIP from the repository page, unzip, and move to your home folder
+# 1. Unzip and move to your home folder
 cd ~/Downloads
 unzip Generation_Fill_Nuke.zip
 mv Generation_Fill_Nuke ~/
