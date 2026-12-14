@@ -1,0 +1,29 @@
+"""Generation Fill - Nuke plugin installer.
+
+setup.sh (or the manual steps in docs/INSTALL.md) installs a copy of this file
+into ~/.nuke/ with __REPO__ replaced by your repo location.  The
+"GENERATION FILL INSTALLER BLOCK" in ~/.nuke/menu.py imports this module
+(``import GenerationFill; GenerationFill.install()``) at Nuke startup: it puts
+the repo's nuke/ folder on sys.path and registers the "GenerationFill" node on
+the Nodes menu.
+"""
+import nuke
+import os
+import sys
+
+# Repo location.  setup.sh bakes in the absolute path; the environment
+# variable wins if set (useful when the repo moves).
+REPO_DIR = os.environ.get("GENERATION_FILL_DIR") or "__REPO__"
+SOURCE_DIR = os.path.join(REPO_DIR, "nuke")
+NODE_MODULE = "generationfill_node"
+
+
+def install():
+    """Register the GenerationFill node. Called from ~/.nuke/menu.py at startup."""
+    if SOURCE_DIR not in sys.path:
+        sys.path.insert(0, SOURCE_DIR)
+    nodes_menu = nuke.menu("Nodes")
+    nodes_menu.addCommand(
+        "GenerationFill",
+        "import %s; %s.create()" % (NODE_MODULE, NODE_MODULE),
+    )
