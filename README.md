@@ -43,6 +43,15 @@ chmod +x setup.sh
 
 Then see [docs/USAGE.md](docs/USAGE.md).
 
+## Uninstalling the plugin
+
+```bash
+./uninstall.sh          # removes the plugin hooks from ~/.nuke/ (keeps model + venv)
+./uninstall.sh --purge  # also deletes the model + venv
+```
+
+Restart Nuke afterwards — the node disappears from the Nodes menu.
+
 ## Repository layout
 
 ```
