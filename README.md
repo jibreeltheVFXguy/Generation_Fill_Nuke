@@ -1,5 +1,7 @@
 # Generation Fill — generative inpainting for Nuke on Apple Silicon
 
+Tutorial: https://youtu.be/OcH67qi2cuE
+
 A free, local alternative to Photoshop's **Generative Fill**, built as a Nuke node.
 
 Mask a region with a Roto, describe the scene that should appear there, and **GenerationFill** runs [FLUX.2 [klein] 4B](https://huggingface.co/black-forest-labs/FLUX.2-klein-4B) locally on your Mac's GPU (Apple MLX), then composites the result back into your graph — **bit-exact outside the mask**.
